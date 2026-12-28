@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <script>document.documentElement.classList.add("js")</script>
 <title>Contact et rendez-vous, Cayenne | CIA Conseil</title>
 <meta name="description" content="Entretien confidentiel de trente minutes avec Richard JOIGNY, en visioconférence ou à Cayenne. Téléphone, WhatsApp et courriel.">
@@ -59,7 +61,7 @@
   <div class="formulaire">
   <form id="f" method="POST" enctype="text/plain" action="mailto:direction@ciagroupe.com?subject=Demande%20de%20contact"
         data-mail="direction@ciagroupe.com" data-tel="594694998768" data-sujet="Demande de contact" data-pied="Message envoyé depuis ciagroupe.com"
-        data-champs="[&quot;Nom et prénom&quot;, &quot;Organisation&quot;, &quot;Pays&quot;, &quot;Email&quot;, &quot;Téléphone ou WhatsApp&quot;, &quot;Vous êtes&quot;]">
+        data-champs="[&quot;Nom et prénom&quot;, &quot;Organisation&quot;, &quot;Pays&quot;, &quot;Email&quot;, &quot;Téléphone ou WhatsApp&quot;, &quot;Vous êtes&quot;]" data-sep=" : ">
     <div class="champ"><label for="n">Nom et prénom <span aria-hidden="true">*</span></label>
       <input id="n" name="nom" required autocomplete="name"></div>
     <div class="champ"><label for="o">Organisation <span aria-hidden="true">*</span></label>
@@ -82,11 +84,11 @@
     <button class="btn" type="submit">Préparer mon message</button>
   </form>
   <div id="sent" hidden>
-    <h2 class="en-marge" style="position:static;max-width:none;margin-bottom:1rem">Votre message est prêt.</h2>
+    <h2 class="en-marge pret-titre" id="sent-t" tabindex="-1">Votre message est prêt.</h2>
     <p>Il est rédigé, il ne reste qu’à l’envoyer. Choisissez votre canal : le message est déjà composé, vous n’avez rien à ressaisir.</p>
     <p class="envoi-actions">
       <a class="btn" id="lien-mail" href="#">Ouvrir dans ma messagerie</a>
-      <a class="btn btn-2" id="lien-wa" href="#" rel="noopener" target="_blank">Envoyer sur WhatsApp</a>
+      <a class="btn btn-2" id="lien-wa" href="#" rel="noopener noreferrer" target="_blank">Envoyer sur WhatsApp</a>
     </p>
     <p class="note">Le message, si vous voulez le relire ou le coller ailleurs :</p>
     <textarea id="recap" readonly rows="9" aria-label="Message composé"></textarea>
@@ -101,11 +103,11 @@
     <ul>
       <li><span class="et">Président</span>Richard JOIGNY</li>
       <li><span class="et">Téléphone et WhatsApp</span><a href="tel:+594694998768">+594 694 99 87 68</a>,
-        <a href="https://wa.me/594694998768" rel="noopener">WhatsApp</a></li>
+        <a href="https://wa.me/594694998768" rel="noopener noreferrer">WhatsApp</a></li>
       <li><span class="et">Courriel</span><a href="mailto:direction@ciagroupe.com">direction@ciagroupe.com</a></li>
       <li><span class="et">Bureaux</span>20 lotissement Patient, route de la Madeleine<br>97300 Cayenne, Guyane française</li>
     </ul>
-    <p class="note" style="margin-top:1.5rem">Si votre projet ne relève pas de notre compétence, nous vous le disons dès le premier échange et nous vous orientons.</p>
+    <p class="note mt-15">Si votre projet ne relève pas de notre compétence, nous vous le disons dès le premier échange et nous vous orientons.</p>
   </div>
 </div></section>
 <script src="assets/js/contact.js" defer></script></main>
@@ -124,7 +126,7 @@
           <p>20 lotissement Patient, route de la Madeleine<br>97300 Cayenne, Guyane française</p>
           <p><a href="tel:+594694998768">+594 694 99 87 68</a></p>
           <p><a href="mailto:direction@ciagroupe.com">direction@ciagroupe.com</a></p>
-          <p><a href="https://wa.me/594694998768" rel="noopener">WhatsApp</a></p>
+          <p><a href="https://wa.me/594694998768" rel="noopener noreferrer">WhatsApp</a></p>
         </address>
       </div>
     </div>

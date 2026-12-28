@@ -18,8 +18,7 @@
   var CHAMPS;
   try { CHAMPS = JSON.parse(f.dataset.champs); } catch (e) { return; }
 
-  var ORDRE = ["nom", "name", "organisation", "pays", "country",
-               "email", "telephone", "phone", "profil", "profile"];
+  var SEP = f.dataset.sep || " : ";
 
   function valeur(noms) {
     for (var i = 0; i < noms.length; i++) {
@@ -40,7 +39,7 @@
     ];
     var lignes = [];
     for (var i = 0; i < paires.length; i++) {
-      if (paires[i][1]) lignes.push(paires[i][0] + " : " + paires[i][1]);
+      if (paires[i][1]) lignes.push(paires[i][0] + SEP + paires[i][1]);
     }
     var message = valeur(["message"]);
     return lignes.join("\n") + "\n\n" + message + "\n\n" + PIED;
@@ -52,7 +51,7 @@
 
     var corps = composer();
     var org = valeur(["organisation"]);
-    var sujet = SUJET + (org ? " : " + org : "");
+    var sujet = SUJET + (org ? SEP + org : "");
 
     document.getElementById("recap").value = corps;
 
@@ -65,7 +64,10 @@
 
     f.hidden = true;
     panneau.hidden = false;
-    panneau.scrollIntoView({ behavior: "smooth", block: "start" });
+    var reduit = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    panneau.scrollIntoView({ behavior: reduit ? "auto" : "smooth", block: "start" });
+    var titre = document.getElementById("sent-t");
+    if (titre) titre.focus({ preventScroll: true });
   });
 
   var bouton = document.getElementById("copier");

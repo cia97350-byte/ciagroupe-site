@@ -1,4 +1,7 @@
 /* ciagroupe.com v4 : le menu des petits écrans et la vidéo d'accueil. Le site se lit sans JavaScript. */
+/* Le site ne s'affiche pas dans le cadre d'un autre site. */
+if (window.top !== window.self) { try { window.top.location = window.self.location.href; } catch (e) { document.documentElement.hidden = true; } }
+
 (function () {
   var entete = document.querySelector(".entete");
   var bouton = document.querySelector(".menu-btn");

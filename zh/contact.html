@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <script>document.documentElement.classList.add("js")</script>
 <title>联系与预约，卡宴 | CIA Conseil</title>
 <meta name="description" content="与 Richard JOIGNY 进行三十分钟的保密会谈，可通过视频会议或在卡宴进行。电话、WhatsApp 与电子邮箱。">
@@ -58,7 +60,7 @@
   <div class="formulaire">
   <form id="f" method="POST" enctype="text/plain" action="mailto:direction@ciagroupe.com?subject=咨询请求"
         data-mail="direction@ciagroupe.com" data-tel="594694998768" data-sujet="咨询请求" data-pied="本消息发送自 ciagroupe.com"
-        data-champs="[&quot;姓名&quot;, &quot;机构&quot;, &quot;国家&quot;, &quot;电子邮箱&quot;, &quot;电话或 WhatsApp&quot;, &quot;您是&quot;]">
+        data-champs="[&quot;姓名&quot;, &quot;机构&quot;, &quot;国家&quot;, &quot;电子邮箱&quot;, &quot;电话或 WhatsApp&quot;, &quot;您是&quot;]" data-sep="：">
     <div class="champ"><label for="n">姓名 <span aria-hidden="true">*</span></label>
       <input id="n" name="nom" required autocomplete="name"></div>
     <div class="champ"><label for="o">机构 <span aria-hidden="true">*</span></label>
@@ -81,11 +83,11 @@
     <button class="btn" type="submit">生成我的消息</button>
   </form>
   <div id="sent" hidden>
-    <h2 class="en-marge" style="position:static;max-width:none;margin-bottom:1rem">您的消息已准备好。</h2>
+    <h2 class="en-marge pret-titre" id="sent-t" tabindex="-1">您的消息已准备好。</h2>
     <p>消息已经写好，只差发送。请选择发送渠道，无需重新输入。</p>
     <p class="envoi-actions">
       <a class="btn" id="lien-mail" href="#">在我的邮件应用中打开</a>
-      <a class="btn btn-2" id="lien-wa" href="#" rel="noopener" target="_blank">通过 WhatsApp 发送</a>
+      <a class="btn btn-2" id="lien-wa" href="#" rel="noopener noreferrer" target="_blank">通过 WhatsApp 发送</a>
     </p>
     <p class="note">如需重读或粘贴到其他地方，消息内容如下：</p>
     <textarea id="recap" readonly rows="9" aria-label="已生成的消息"></textarea>
@@ -100,11 +102,11 @@
     <ul>
       <li><span class="et">总裁</span>Richard JOIGNY</li>
       <li><span class="et">电话与 WhatsApp</span><a href="tel:+594694998768">+594 694 99 87 68</a>,
-        <a href="https://wa.me/594694998768" rel="noopener">WhatsApp</a></li>
+        <a href="https://wa.me/594694998768" rel="noopener noreferrer">WhatsApp</a></li>
       <li><span class="et">电子邮箱</span><a href="mailto:direction@ciagroupe.com">direction@ciagroupe.com</a></li>
       <li><span class="et">办公地点</span>20 lotissement Patient, route de la Madeleine<br>97300 Cayenne, 法属圭亚那</li>
     </ul>
-    <p class="note" style="margin-top:1.5rem">如果您的项目不属于我们的专业范围，我们会在首次沟通时如实告知，并为您推荐合适的去向。</p>
+    <p class="note mt-15">如果您的项目不属于我们的专业范围，我们会在首次沟通时如实告知，并为您推荐合适的去向。</p>
   </div>
 </div></section>
 <script src="../assets/js/contact.js" defer></script></main>
@@ -123,7 +125,7 @@
           <p>20 lotissement Patient, route de la Madeleine<br>97300 Cayenne, 法属圭亚那</p>
           <p><a href="tel:+594694998768">+594 694 99 87 68</a></p>
           <p><a href="mailto:direction@ciagroupe.com">direction@ciagroupe.com</a></p>
-          <p><a href="https://wa.me/594694998768" rel="noopener">WhatsApp</a></p>
+          <p><a href="https://wa.me/594694998768" rel="noopener noreferrer">WhatsApp</a></p>
         </address>
       </div>
     </div>

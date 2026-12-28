@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <script>document.documentElement.classList.add("js")</script>
 <title>Contact and appointments, Cayenne | CIA Conseil</title>
 <meta name="description" content="A confidential thirty-minute call with Richard JOIGNY, by video call or in Cayenne. Phone, WhatsApp and email.">
@@ -59,7 +61,7 @@
   <div class="formulaire">
   <form id="f" method="POST" enctype="text/plain" action="mailto:direction@ciagroupe.com?subject=Enquiry"
         data-mail="direction@ciagroupe.com" data-tel="594694998768" data-sujet="Enquiry" data-pied="Message sent from ciagroupe.com"
-        data-champs="[&quot;Full name&quot;, &quot;Organisation&quot;, &quot;Country&quot;, &quot;Email&quot;, &quot;Phone or WhatsApp&quot;, &quot;You are&quot;]">
+        data-champs="[&quot;Full name&quot;, &quot;Organisation&quot;, &quot;Country&quot;, &quot;Email&quot;, &quot;Phone or WhatsApp&quot;, &quot;You are&quot;]" data-sep=": ">
     <div class="champ"><label for="n">Full name <span aria-hidden="true">*</span></label>
       <input id="n" name="nom" required autocomplete="name"></div>
     <div class="champ"><label for="o">Organisation <span aria-hidden="true">*</span></label>
@@ -82,11 +84,11 @@
     <button class="btn" type="submit">Prepare my message</button>
   </form>
   <div id="sent" hidden>
-    <h2 class="en-marge" style="position:static;max-width:none;margin-bottom:1rem">Your message is ready.</h2>
+    <h2 class="en-marge pret-titre" id="sent-t" tabindex="-1">Your message is ready.</h2>
     <p>It is written; all that is left is to send it. Choose your channel, nothing to retype.</p>
     <p class="envoi-actions">
       <a class="btn" id="lien-mail" href="#">Open in my mail app</a>
-      <a class="btn btn-2" id="lien-wa" href="#" rel="noopener" target="_blank">Send on WhatsApp</a>
+      <a class="btn btn-2" id="lien-wa" href="#" rel="noopener noreferrer" target="_blank">Send on WhatsApp</a>
     </p>
     <p class="note">The message, should you wish to read it again or paste it elsewhere:</p>
     <textarea id="recap" readonly rows="9" aria-label="Composed message"></textarea>
@@ -101,11 +103,11 @@
     <ul>
       <li><span class="et">President</span>Richard JOIGNY</li>
       <li><span class="et">Phone and WhatsApp</span><a href="tel:+594694998768">+594 694 99 87 68</a>,
-        <a href="https://wa.me/594694998768" rel="noopener">WhatsApp</a></li>
+        <a href="https://wa.me/594694998768" rel="noopener noreferrer">WhatsApp</a></li>
       <li><span class="et">Email</span><a href="mailto:direction@ciagroupe.com">direction@ciagroupe.com</a></li>
       <li><span class="et">Offices</span>20 lotissement Patient, route de la Madeleine<br>97300 Cayenne, French Guiana</li>
     </ul>
-    <p class="note" style="margin-top:1.5rem">If your project falls outside what we do, we tell you in the first exchange and point you to the right contact.</p>
+    <p class="note mt-15">If your project falls outside what we do, we tell you in the first exchange and point you to the right contact.</p>
   </div>
 </div></section>
 <script src="../assets/js/contact.js" defer></script></main>
@@ -124,7 +126,7 @@
           <p>20 lotissement Patient, route de la Madeleine<br>97300 Cayenne, French Guiana</p>
           <p><a href="tel:+594694998768">+594 694 99 87 68</a></p>
           <p><a href="mailto:direction@ciagroupe.com">direction@ciagroupe.com</a></p>
-          <p><a href="https://wa.me/594694998768" rel="noopener">WhatsApp</a></p>
+          <p><a href="https://wa.me/594694998768" rel="noopener noreferrer">WhatsApp</a></p>
         </address>
       </div>
     </div>

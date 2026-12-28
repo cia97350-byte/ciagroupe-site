@@ -431,7 +431,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
   .etapes{grid-template-columns:1fr}
   .pied-col,.pied-col:last-of-type{grid-column:1 / -1}
   /* carte régionale : seules les étiquettes principales, en plus grand */
-  .aplat-carte .sec{display:none}
+  .aplat-carte .sec,.aplat-carte .carte .t-ville{display:none}
   .aplat-carte .carte text{font-size:26px}
   .aplat-carte .carte .t-pays,.aplat-carte .carte .t-mer{font-size:24px;letter-spacing:.08em}
   .aplat-carte .carte .t-ville-ici{font-size:30px}
@@ -450,3 +450,10 @@ html:not(.js) .menu-btn{display:none}
 }
 input,select,textarea{min-height:2.9rem}
 .langues a,.langues span{min-height:2.75rem;display:inline-flex;align-items:center}
+
+/* utilitaires (aucun style en ligne : la politique de sécurité du contenu les interdit) */
+.mt-15{margin-top:1.5rem}.mt-175{margin-top:1.75rem}.mt-2{margin-top:2rem}
+.bloc.pt-bloc{padding-top:var(--bloc)}
+.en-marge.pret-titre{position:static;max-width:none;margin-bottom:1rem}
+.en-marge.pret-titre:focus{outline:none}
+.carte .echelle.clair{stroke:#A9CDD4}
