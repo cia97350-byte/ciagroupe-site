@@ -5,6 +5,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ciagroupe.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ciagroupe.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ciagroupe.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ciagroupe.com/nl/"/>
   </url>
   <url><loc>https://ciagroupe.com/collectivites-territoriales.html</loc><lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ciagroupe.com/collectivites-territoriales.html"/>
@@ -55,6 +56,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ciagroupe.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ciagroupe.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ciagroupe.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ciagroupe.com/nl/"/>
   </url>
   <url><loc>https://ciagroupe.com/en/public-sector.html</loc><lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ciagroupe.com/collectivites-territoriales.html"/>
@@ -103,6 +105,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ciagroupe.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ciagroupe.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ciagroupe.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ciagroupe.com/nl/"/>
   </url>
   <url><loc>https://ciagroupe.com/pt/setor-publico.html</loc><lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ciagroupe.com/collectivites-territoriales.html"/>
@@ -151,6 +154,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ciagroupe.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ciagroupe.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ciagroupe.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ciagroupe.com/nl/"/>
   </url>
   <url><loc>https://ciagroupe.com/zh/public-sector.html</loc><lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ciagroupe.com/collectivites-territoriales.html"/>
@@ -193,5 +197,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ciagroupe.com/en/legal.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ciagroupe.com/pt/aviso-legal.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ciagroupe.com/zh/legal.html"/>
+  </url>
+  <url><loc>https://ciagroupe.com/nl/</loc><lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ciagroupe.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ciagroupe.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ciagroupe.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ciagroupe.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ciagroupe.com/nl/"/>
   </url>
 </urlset>

@@ -459,3 +459,7 @@ input,select,textarea{min-height:2.9rem}
 .en-marge.pret-titre{position:static;max-width:none;margin-bottom:1rem}
 .en-marge.pret-titre:focus{outline:none}
 .carte .echelle.clair{stroke:#A9CDD4}
+/* Groupe de mots insécable (titres chinois) */
+.nb{white-space:nowrap}
+/* Très petits écrans : « CIA Conseil » et cinq langues tiennent sur la ligne d'en-tête */
+@media (max-width:24rem){.marque{gap:.45rem}.marque img{width:2rem;height:2rem}.marque-nom b{font-size:.875rem;letter-spacing:.02em}.langues a,.langues span{padding-inline:.2rem}}
