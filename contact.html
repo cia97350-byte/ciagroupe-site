@@ -28,7 +28,8 @@
 <meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="assets/img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Archivo.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/SourceSerif4.woff2" crossorigin>
@@ -47,7 +48,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Navigation principale"><a href="gateway.html">S’implanter en Guyane</a><a href="entreprises.html">Entreprises et groupes</a><a href="cabinet.html">Le cabinet</a><a href="contact.html" aria-current="page">Contact</a></nav>
     <div class="langues" role="group" aria-label="Langue"><span class="ici" aria-current="true">FR</span><a href="en/contact.html" hreflang="en" lang="en">EN</a><a href="pt/contato.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="zh/contact.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></div>
-    <a class="btn" href="contact.html">Prendre rendez-vous</a>
+    <a class="btn" href="#f">Prendre rendez-vous</a>
   </div>
 </header>
 <main id="contenu"><section class="titre-page"><div class="wrap">
@@ -79,7 +80,8 @@
         <input id="t" type="tel" name="telephone" autocomplete="tel"></div>
     </div>
     <div class="champ"><label for="m">Votre projet en quelques lignes <span aria-hidden="true">*</span></label>
-      <textarea id="m" name="message" required></textarea></div>
+      <textarea id="m" name="message" required maxlength="1500" aria-describedby="m-aide"></textarea>
+      <p class="note aide" id="m-aide"><span>1 500 caractères au maximum.</span><span id="m-compte" aria-hidden="true"></span></p></div>
     <p class="note">Ces informations servent uniquement à répondre à votre demande. Elles ne sont ni vendues ni cédées. Elles sont lues par le cabinet et, si votre dossier l’exige et avec votre accord, par les intervenants qu’il mobilise. Le détail est dans nos <a href="mentions-legales.html">mentions légales et données personnelles</a>.</p>
     <button class="btn" type="submit">Préparer mon message</button>
   </form>

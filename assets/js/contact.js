@@ -20,6 +20,18 @@
 
   var SEP = f.dataset.sep || " : ";
 
+  /* Longueur du message : la limite est celle de l'attribut maxlength du champ. Au-delà, certains
+     logiciels de messagerie refusent le lien mailto. Le compteur n'est qu'une aide visuelle. */
+  var zoneMsg = f.elements["message"];
+  var MAX = (zoneMsg && zoneMsg.maxLength > 0) ? zoneMsg.maxLength : 1500;
+  var compte = document.getElementById("m-compte");
+  function compter() {
+    if (!zoneMsg || !compte) return;
+    if (zoneMsg.value.length > MAX) zoneMsg.value = zoneMsg.value.slice(0, MAX);
+    compte.textContent = zoneMsg.value.length + " / " + MAX;
+  }
+  if (zoneMsg) { zoneMsg.addEventListener("input", compter); compter(); }
+
   function valeur(noms) {
     for (var i = 0; i < noms.length; i++) {
       var el = f.elements[noms[i]];
@@ -41,7 +53,7 @@
     for (var i = 0; i < paires.length; i++) {
       if (paires[i][1]) lignes.push(paires[i][0] + SEP + paires[i][1]);
     }
-    var message = valeur(["message"]);
+    var message = valeur(["message"]).slice(0, MAX);
     return lignes.join("\n") + "\n\n" + message + "\n\n" + PIED;
   }
 

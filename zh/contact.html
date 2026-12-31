@@ -28,7 +28,8 @@
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="../assets/img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/Archivo.woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -46,7 +47,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">菜单</button>
     <nav class="nav" id="nav" aria-label="主导航"><a href="gateway.html">落户法属圭亚那</a><a href="companies.html">企业与集团</a><a href="firm.html">关于事务所</a><a href="contact.html" aria-current="page">联系我们</a></nav>
     <div class="langues" role="group" aria-label="语言"><a href="../contact.html" hreflang="fr" lang="fr">FR</a><a href="../en/contact.html" hreflang="en" lang="en">EN</a><a href="../pt/contato.html" hreflang="pt-BR" lang="pt-BR">PT</a><span class="ici" aria-current="true">中文</span></div>
-    <a class="btn" href="contact.html">预约会谈</a>
+    <a class="btn" href="#f">预约会谈</a>
   </div>
 </header>
 <main id="contenu"><section class="titre-page"><div class="wrap">
@@ -78,7 +79,8 @@
         <input id="t" type="tel" name="telephone" autocomplete="tel"></div>
     </div>
     <div class="champ"><label for="m">用几行字介绍您的项目 <span aria-hidden="true">*</span></label>
-      <textarea id="m" name="message" required></textarea></div>
+      <textarea id="m" name="message" required maxlength="1500" aria-describedby="m-aide"></textarea>
+      <p class="note aide" id="m-aide"><span>最多 1500 个字符。</span><span id="m-compte" aria-hidden="true"></span></p></div>
     <p class="note">这些信息仅用于回复您的请求，不会被出售或转让。阅读这些信息的是事务所；如项目需要并经您同意，事务所调用的专业人员也会阅读。详见我们的<a href="legal.html">法律声明与个人数据</a>。</p>
     <button class="btn" type="submit">生成我的消息</button>
   </form>

@@ -28,7 +28,8 @@
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="../assets/img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/Archivo.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/SourceSerif4.woff2" crossorigin>
@@ -47,7 +48,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Navegação principal"><a href="gateway.html">Instalar-se na Guiana Francesa</a><a href="empresas.html">Empresas e grupos</a><a href="escritorio.html">O escritório</a><a href="contato.html" aria-current="page">Contato</a></nav>
     <div class="langues" role="group" aria-label="Idioma"><a href="../contact.html" hreflang="fr" lang="fr">FR</a><a href="../en/contact.html" hreflang="en" lang="en">EN</a><span class="ici" aria-current="true">PT</span><a href="../zh/contact.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></div>
-    <a class="btn" href="contato.html">Agendar uma conversa</a>
+    <a class="btn" href="#f">Agendar uma conversa</a>
   </div>
 </header>
 <main id="contenu"><section class="titre-page"><div class="wrap">
@@ -79,7 +80,8 @@
         <input id="t" type="tel" name="telephone" autocomplete="tel"></div>
     </div>
     <div class="champ"><label for="m">O seu projeto em poucas linhas <span aria-hidden="true">*</span></label>
-      <textarea id="m" name="message" required></textarea></div>
+      <textarea id="m" name="message" required maxlength="1500" aria-describedby="m-aide"></textarea>
+      <p class="note aide" id="m-aide"><span>Máximo de 1.500 caracteres.</span><span id="m-compte" aria-hidden="true"></span></p></div>
     <p class="note">Essas informações servem apenas para responder ao seu pedido. Elas não são vendidas nem cedidas. São lidas pelo escritório e, se o seu caso exigir e com a sua concordância, pelos especialistas que ele mobiliza. Os detalhes estão em nossas <a href="aviso-legal.html">informações legais e dados pessoais</a>.</p>
     <button class="btn" type="submit">Preparar minha mensagem</button>
   </form>

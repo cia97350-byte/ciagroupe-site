@@ -28,7 +28,8 @@
 <meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="../assets/img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/Archivo.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/SourceSerif4.woff2" crossorigin>
@@ -47,7 +48,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main navigation"><a href="gateway.html">Set up in French Guiana</a><a href="companies.html">Companies and groups</a><a href="firm.html">The firm</a><a href="contact.html" aria-current="page">Contact</a></nav>
     <div class="langues" role="group" aria-label="Language"><a href="../contact.html" hreflang="fr" lang="fr">FR</a><span class="ici" aria-current="true">EN</span><a href="../pt/contato.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../zh/contact.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></div>
-    <a class="btn" href="contact.html">Book a call</a>
+    <a class="btn" href="#f">Book a call</a>
   </div>
 </header>
 <main id="contenu"><section class="titre-page"><div class="wrap">
@@ -79,7 +80,8 @@
         <input id="t" type="tel" name="telephone" autocomplete="tel"></div>
     </div>
     <div class="champ"><label for="m">Your project in a few lines <span aria-hidden="true">*</span></label>
-      <textarea id="m" name="message" required></textarea></div>
+      <textarea id="m" name="message" required maxlength="1500" aria-describedby="m-aide"></textarea>
+      <p class="note aide" id="m-aide"><span>1,500 characters maximum.</span><span id="m-compte" aria-hidden="true"></span></p></div>
     <p class="note">This information is used only to answer your enquiry. It is neither sold nor passed on. It is read by the firm and, if your project requires it and with your consent, by the professionals it brings in. Details are in our <a href="legal.html">legal notice and personal data</a> page.</p>
     <button class="btn" type="submit">Prepare my message</button>
   </form>
